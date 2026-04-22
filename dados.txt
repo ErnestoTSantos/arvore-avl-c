@@ -1,0 +1,36 @@
+2345
+Elgio Schlemer
+Rua almirante valdez, 123, Porto Alegre
+85.456.8988.324/31
+787
+Beltrano da silava
+Av Jovinal
+7878.323.23.33
+999
+Ana Clara Souza
+Rua das Flores, 45, Canoas
+123.456.789-00
+1500
+Carlos Eduardo Lima
+Av Brasil, 1000, São Paulo
+987.654.321-00
+321
+Bruno Henrique Alves
+Rua A, 200, Curitiba
+111.222.333-44
+456
+Daniela Martins
+Rua B, 300, Florianópolis
+222.333.444-55
+888
+Fernanda Costa
+Av Central, 400, Belo Horizonte
+333.444.555-66
+111
+Gabriel Pereira
+Rua Norte, 500, Recife
+444.555.666-77
+222
+Helena Rocha
+Rua Sul, 600, Salvador
+555.666.777-88

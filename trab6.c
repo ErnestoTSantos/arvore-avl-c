@@ -135,26 +135,27 @@ int main(int argc, char *argv[])
         if (!arq)
             return (1);
 
-        while (!feof(arq)) {
-            fgets(buf, 1000, arq);
-            if (feof(arq))
-                break;
+        while (fgets(buf, 1000, arq) != NULL) {
 
             novo = malloc(sizeof(AVL));
             if (!novo)
                 return (2);
 
             novo->mat = atoi(buf);
+
             fgets(novo->nome, STRMAX, arq);
             limpa(novo->nome);
+
             fgets(novo->endereco, STRMAX * 10, arq);
             limpa(novo->endereco);
+
             fgets(novo->cpf, 20, arq);
             limpa(novo->cpf);
 
             novo->e = NULL;
             novo->d = NULL;
             novo->bal = 0;
+
             raiz = inserir(raiz, novo);
         }
 
